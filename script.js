@@ -1,4 +1,4 @@
-<script>
+
         // ----- ESTADO DE LA APLICACIÓN -----
         let pages;
         let cart = []; // Array de objetos de pedido
@@ -1403,5 +1403,6 @@
             }
         }
         
-    </script>
+
+
 
